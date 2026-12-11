@@ -9,3 +9,5 @@ removeOdds ns = [n | n <- ns, not (odd n)]
 shortWords xs = [x | x <- words xs, length' x <= 3]
 
 longWords xs = [x | x <- words xs, length' x >= 3]
+
+rightTriangles m = [(a, b, c) | c <- [1 .. m], b <- [1 .. c], a <- [1 .. b], a ^ 2 + b ^ 2 == c ^ 2]
